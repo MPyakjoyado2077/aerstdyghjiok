@@ -1,0 +1,5 @@
+C:\Users\user\Desktop\adonetsql\day6\Hometask\Mainapp\obj\Debug\net9.0\Mainapp.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\adonetsql\day6\Hometask\Mainapp\obj\Debug\net9.0\Mainapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\adonetsql\day6\Hometask\Mainapp\obj\Debug\net9.0\Mainapp.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\adonetsql\day6\Hometask\Mainapp\obj\Debug\net9.0\Mainapp.AssemblyInfo.cs
+C:\Users\user\Desktop\adonetsql\day6\Hometask\Mainapp\obj\Debug\net9.0\Mainapp.csproj.CoreCompileInputs.cache
